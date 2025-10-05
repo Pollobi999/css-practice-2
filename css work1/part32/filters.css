@@ -1,0 +1,29 @@
+img{
+    width:33%;
+    height:auto;
+    float: left;
+}
+.blur{
+    filter: blur(2px);
+}
+.brightness{
+    filter:brightness(250%);
+}
+.contrast{
+    filter: contrast(200%);
+}
+.grayscale{
+    filter: grayscale(200%);
+}
+.invert{
+    filter:invert(150%);
+}
+.saturate{
+    filter: saturate(5);
+}
+.opacity{
+    filter: opacity(50%);
+}
+.sepia{
+    filter: sepia(100%);
+}

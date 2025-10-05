@@ -1,0 +1,11 @@
+h2:nth-child(3){
+    color:aquamarine
+
+}
+h2:last-child{
+    color: brown;
+}
+p::first-letter{
+    color: rgb(13, 35, 204);
+    
+}

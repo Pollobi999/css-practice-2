@@ -1,0 +1,25 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background: red;
+    transition: width 3s,height 3s;
+    transition-delay: 2s ;
+}
+.box:hover{
+    width: 200px;
+    height: 200px;
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background: red;
+    transition: width 3s,height 3s,transform 3s;
+    transition-delay: 2s ;
+    transition-timing-function: ease;
+    transition-duration: 3s;
+}
+.box1:hover{
+    width: 200px;
+    height:200px;
+    transform: rotate(180deg);
+}

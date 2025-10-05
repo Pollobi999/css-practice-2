@@ -1,0 +1,26 @@
+h2{
+    font-size: 90px;
+    text-align: center;
+    text-shadow: -1px 0 red, 0 1px green, 1px 0 yellow, 0 -1px red;
+}
+.pollobi{
+    width:400px;
+    text-align: center;
+    margin:auto;
+    border: 1px solid rgb(190, 171, 171);
+   
+}
+.pollobi:hover{
+     box-shadow: 4px 8px 10px rgb(185, 140, 140),4px 8px 10px rgb(169, 141, 141);
+}
+.pollobi img{
+    width: 100%;
+}
+.container{
+    padding: 10px;
+}
+.pollobi h3{
+    font-size: 20px;
+    text-transform: capitalize;
+    margin:0px;
+}

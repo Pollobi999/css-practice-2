@@ -1,0 +1,10 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background: red;
+    border: 2px solid black;
+    padding: 10px;
+    font-size: 20px;
+    margin: 50px auto;
+    transform: skewX(45deg);
+}
